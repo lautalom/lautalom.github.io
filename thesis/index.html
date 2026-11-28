@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Valoración de swaptions bajo el modelo de mercado Libor | Lautaro Lombardi</title>
+    <meta
+      name="description"
+      content="Master's thesis in Computer Science (UNC-FAMAF, 2025) on pricing Bermudan and European swaptions under the LIBOR market model."
+    />
+    <link rel="canonical" href="https://lautalom.github.io/thesis/" />
+
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Lautaro Lombardi" />
+    <meta property="og:title" content="Valoración de swaptions bajo el modelo de mercado Libor" />
+    <meta
+      property="og:description"
+      content="Master's thesis in Computer Science (UNC-FAMAF, 2025) on pricing Bermudan and European swaptions under the LIBOR market model."
+    />
+    <meta property="og:url" content="https://lautalom.github.io/thesis/" />
+    <meta property="og:image" content="https://lautalom.github.io/thesis/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="627" />
+    <meta property="og:image:alt" content="Cover: Valoración de swaptions bajo el modelo de mercado Libor" />
+    <meta property="og:locale" content="en_US" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Valoración de swaptions bajo el modelo de mercado Libor" />
+    <meta
+      name="twitter:description"
+      content="Master's thesis in Computer Science (UNC-FAMAF, 2025) on pricing Bermudan and European swaptions under the LIBOR market model."
+    />
+    <meta name="twitter:image" content="https://lautalom.github.io/thesis/og.png" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/hanken.woff2" as="font" type="font/woff2" crossorigin />
+    <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
+    <link rel="stylesheet" href="/theme.css" />
+    <link rel="stylesheet" href="/site.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/">Lautaro Lombardi</a>
+        <nav class="site-nav" aria-label="Main">
+          <a href="/">Home</a>
+          <a href="/about.html">About</a>
+          <a href="/thesis/" aria-current="page">Thesis</a>
+          <a href="/contact.html">Contact</a>
+        </nav>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle appearance">
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"/>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero-stage" aria-labelledby="thesis-title">
+        <div class="wrap">
+          <div class="glass-surface glass-hero">
+            <div class="thesis-grid thesis-grid--hero">
+              <div>
+                <h1 class="thesis-h1" id="thesis-title">
+                  Valoración de swaptions bajo el modelo de mercado Libor
+                </h1>
+                <p class="thesis-subtitle">Master's thesis · Computer Science · 2025</p>
+                <p class="thesis-meta">
+                  National University of Córdoba, FAMAF<br />
+                  Author: Lautaro Marcelo Lombardi Borsatto<br />
+                  Advisor: Noemí Patricia Kisbye
+                </p>
+              </div>
+              <a
+                class="thesis-media"
+                href="https://rdu.unc.edu.ar/server/api/core/bitstreams/dd577eb4-3fd7-4b21-a6a0-c814a4284afd/content"
+                tabindex="-1"
+                aria-hidden="true"
+              >
+                <img src="/thesis/og.png" alt="" width="1200" height="627" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="abstract">
+        <div class="wrap">
+          <div class="panel prose-panel">
+            <h2 id="abstract">Abstract</h2>
+            <p>
+              The set of techniques for pricing interest rate derivatives that
+              stemmed from the original work of Heath, Jarrow and Morton (HJM) in
+              the late 1980s is referred to here as the &ldquo;modern&rdquo;
+              approach or the &ldquo;LIBOR market model&rdquo;. This work explores
+              the pricing of Bermudan and European swaption contracts under the
+              LIBOR market model.
+            </p>
+            <p>
+              For the Bermudan swaption case in particular, it explores an
+              approach that derives a parametrized exercise boundary from the
+              intrinsic value of the sub-swaptions exercisable at each point in
+              time, which effectively yields a very good lower bound on the
+              swaption price.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="cta-stage" aria-labelledby="read">
+        <div class="wrap">
+          <div class="glass-surface glass-cta">
+            <div>
+              <h2 id="read">Read it</h2>
+              <p class="section-copy">
+                Full PDF, reference implementation, and university archive records.
+              </p>
+            </div>
+            <div class="actions">
+              <a
+                class="btn btn-primary"
+                href="https://rdu.unc.edu.ar/server/api/core/bitstreams/dd577eb4-3fd7-4b21-a6a0-c814a4284afd/content"
+                >Download PDF</a
+              >
+              <a
+                class="btn btn-glass"
+                href="https://github.com/lautalom/Swaption-Simple-Approach"
+                >Code (GitHub)</a
+              >
+              <a class="btn btn-glass" href="http://hdl.handle.net/11086/555699"
+                >Permanent handle</a
+              >
+              <a
+                class="btn btn-glass"
+                href="https://rdu.unc.edu.ar/items/624bf8f2-8e45-429f-8f80-a21c9201a295"
+                >RDU-UNC Repository</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>© <span data-year>2024</span> Lautaro Lombardi · All Rights Reversed</p>
+        <div class="footer-links">
+          <a href="/">Home</a>
+          <a href="/about.html">About</a>
+          <a href="/contact.html">Contact</a>
+          <a href="https://github.com/lautalom">GitHub</a>
+          <a href="https://www.linkedin.com/in/lautaro-lombardi/">LinkedIn</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/main.js"></script>
+  </body>
+</html>
