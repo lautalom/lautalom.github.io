@@ -13,6 +13,7 @@ document.addEventListener("DOMContentLoaded", function () {
   });
 
   var root = document.documentElement;
+  var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var mqDark = window.matchMedia("(prefers-color-scheme: dark)");
 
   function activeTheme() {
@@ -34,7 +35,14 @@ document.addEventListener("DOMContentLoaded", function () {
     updateToggle(btn);
     btn.addEventListener("click", function () {
       var next = activeTheme() === "dark" ? "light" : "dark";
-      root.dataset.theme = next;
+      var apply = function () {
+        root.dataset.theme = next;
+      };
+      if (document.startViewTransition && !reducedMotion) {
+        document.startViewTransition(apply);
+      } else {
+        apply();
+      }
       try {
         localStorage.setItem("theme", next);
       } catch (e) {}
@@ -51,7 +59,6 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   var finePointer = window.matchMedia("(pointer: fine)").matches;
-  var reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   if (finePointer && !reducedMotion) {
     document.querySelectorAll(".glass-surface").forEach(function (surface) {
       var raf = 0;
