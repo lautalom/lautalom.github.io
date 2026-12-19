@@ -3,12 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)" />
-    <meta name="theme-color" content="#08080a" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#f9f8f6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#141311" media="(prefers-color-scheme: dark)" />
     <title>About | Lautaro Lombardi</title>
     <meta
       name="description"
-      content="About Lautaro Lombardi — Computer Scientist and Software Engineer. Interests: software, security, math, Messi, hiking, padel and running."
+      content="About Lautaro Lombardi — Computer Scientist and Software Engineer. Tools, interests, and TryHackMe profile."
     />
     <link rel="canonical" href="https://lautalom.github.io/about.html" />
 
@@ -24,75 +24,128 @@
 
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="preload" href="/fonts/hanken.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap"
+      rel="stylesheet"
+    />
     <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t;}catch(e){}</script>
     <link rel="stylesheet" href="/theme.css" />
     <link rel="stylesheet" href="/site.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
     <header class="site-header">
       <div class="wrap header-inner">
         <a class="brand" href="/">Lautaro Lombardi</a>
-        <nav class="site-nav" aria-label="Main">
-          <a href="/">Home</a>
-          <a href="/about.html" aria-current="page">About</a>
-          <a href="/thesis/">Thesis</a>
-          <a href="/contact.html">Contact</a>
-        </nav>
-        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle appearance">
-          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-          </svg>
-          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
-          </svg>
-        </button>
+        <div class="header-right">
+          <nav class="site-nav" aria-label="Main">
+            <a href="/">Home</a>
+            <a href="/about.html" aria-current="page">About</a>
+            <a href="/thesis/">Thesis</a>
+            <a href="/contact.html">Contact</a>
+          </nav>
+          <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle appearance">
+            <svg class="icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+            </svg>
+            <svg class="icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
+            </svg>
+          </button>
+        </div>
       </div>
     </header>
 
-    <main>
-      <section class="hero-stage" aria-labelledby="about-heading">
+    <main id="main">
+      <section class="band" aria-labelledby="about-heading">
         <div class="wrap">
-          <div class="glass-surface glass-hero">
-            <div class="hero-grid">
-              <div>
-                <h1 id="about-heading">About me</h1>
-                <p class="hero-lead">
-                  Hi! I'm Lautaro. I was a Computer Scientist last time I checked.
-                  I'm probably learning something now, or sleeping.
-                </p>
-                <p class="hero-copy-secondary">
-                  I love Lionel Messi, hiking, playing padel, and going for runs.
-                  I'm currently working as a Software Engineer.
-                </p>
-                <div class="actions">
-                  <a class="btn btn-primary" href="/contact.html">Get in touch</a>
-                  <a class="btn btn-glass" href="/thesis/">Read thesis</a>
-                </div>
+          <div class="hero-grid">
+            <div>
+              <h1 id="about-heading">About me</h1>
+              <p class="hero-lead">
+                Hi! I'm Lautaro. I was a Computer Scientist last time I checked. I'm probably learning something now, or sleeping.
+              </p>
+              <p class="hero-secondary">
+                I love Lionel Messi, hiking, playing padel, and going for runs. I'm currently working as a Software Engineer.
+              </p>
+              <div class="action-row">
+                <a class="link-pri" href="/contact.html">Get in touch</a>
+                <a class="link-sec" href="/thesis/">Read thesis</a>
               </div>
+            </div>
 
-              <div class="portrait-frame">
-                <picture>
-                  <source srcset="/images/lautaro.webp" type="image/webp" />
-                  <img
-                    src="/images/lautaro.jpg"
-                    alt="Portrait of Lautaro Lombardi"
-                    width="1000"
-                    height="1000"
-                    fetchpriority="high"
-                  />
-                </picture>
-              </div>
+            <div class="portrait-wrap">
+              <picture>
+                <source srcset="/images/lautaro.webp" type="image/webp" />
+                <img
+                  src="/images/lautaro.jpg"
+                  alt="Portrait of Lautaro Lombardi"
+                  width="1000"
+                  height="1000"
+                  fetchpriority="high"
+                />
+              </picture>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section" aria-labelledby="interests">
+      <section class="band band--alt" aria-labelledby="tools">
         <div class="wrap">
-          <div class="panel">
+          <div class="split-intro">
+            <div>
+              <h2 id="tools">Tools I use</h2>
+              <p class="spread-copy">
+                The daily setup for writing software, orchestrating agents, and running Linux.
+              </p>
+            </div>
+            <dl class="ledger">
+              <div class="ledger-row ledger-row--two">
+                <dt class="ledger-title">T3 Code</dt>
+                <dd class="ledger-desc">Agent workspace</dd>
+              </div>
+              <div class="ledger-row ledger-row--two">
+                <dt class="ledger-title">Orca</dt>
+                <dd class="ledger-desc">Agent tooling &amp; worktrees</dd>
+              </div>
+              <div class="ledger-row ledger-row--two">
+                <dt class="ledger-title">opencode</dt>
+                <dd class="ledger-desc">CLI coding agent</dd>
+              </div>
+              <div class="ledger-row ledger-row--two">
+                <dt class="ledger-title">herdr</dt>
+                <dd class="ledger-desc">Agent tooling</dd>
+              </div>
+              <div class="ledger-row ledger-row--two">
+                <dt class="ledger-title">Neovim</dt>
+                <dd class="ledger-desc">Will bring it up unprompted. Can exit it.</dd>
+              </div>
+              <div class="ledger-row ledger-row--two">
+                <dt class="ledger-title">Zed</dt>
+                <dd class="ledger-desc">When I want an editor with a GUI</dd>
+              </div>
+              <div class="ledger-row ledger-row--two">
+                <dt class="ledger-title">Omarchy</dt>
+                <dd class="ledger-desc">My desktop</dd>
+              </div>
+              <div class="ledger-row ledger-row--two">
+                <dt class="ledger-title">Agents</dt>
+                <dd class="ledger-desc">Codex, Claude, Antigravity, and whatever multiplies output</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section class="band band--ruled-bottom" aria-labelledby="interests">
+        <div class="wrap">
+          <div class="split-intro">
             <h2 id="interests">Interests</h2>
-            <ul class="pill-list">
+            <ul class="plain-list">
               <li>Software Engineering</li>
               <li>Computer Science</li>
               <li>Cybersecurity</li>
@@ -104,13 +157,11 @@
         </div>
       </section>
 
-      <section class="section" aria-labelledby="thm" style="padding-bottom: clamp(48px, 7vw, 88px);">
+      <section class="band" aria-labelledby="thm">
         <div class="wrap">
-          <div class="panel">
-            <h2 id="thm">TryHackMe</h2>
-            <div class="thm-frame">
-              <script src="https://tryhackme.com/badge/122134"></script>
-            </div>
+          <h2 id="thm">TryHackMe</h2>
+          <div class="thm-frame">
+            <script src="https://tryhackme.com/badge/122134"></script>
           </div>
         </div>
       </section>
@@ -118,13 +169,12 @@
 
     <footer class="site-footer">
       <div class="wrap footer-inner">
-        <p>© <span data-year>2024</span> Lautaro Lombardi · All Rights Reversed</p>
+        <span>T3 Code · Orca · opencode · herdr · Neovim · Zed</span>
         <div class="footer-links">
           <a href="/">Home</a>
           <a href="/thesis/">Thesis</a>
           <a href="/contact.html">Contact</a>
-          <a href="https://github.com/lautalom">GitHub</a>
-          <a href="https://www.linkedin.com/in/lautaro-lombardi/">LinkedIn</a>
+          <span>© <span data-year>2026</span> Lautaro Lombardi</span>
         </div>
       </div>
     </footer>

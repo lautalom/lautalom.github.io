@@ -57,27 +57,4 @@ document.addEventListener("DOMContentLoaded", function () {
       }
     });
   }
-
-  var finePointer = window.matchMedia("(pointer: fine)").matches;
-  if (finePointer && !reducedMotion) {
-    document.querySelectorAll(".glass-surface").forEach(function (surface) {
-      var raf = 0;
-      var px = 22;
-      var py = 16;
-
-      surface.addEventListener("pointermove", function (e) {
-        var rect = surface.getBoundingClientRect();
-        if (!rect.width || !rect.height) return;
-        px = Math.max(0, Math.min(100, ((e.clientX - rect.left) / rect.width) * 100));
-        py = Math.max(0, Math.min(100, ((e.clientY - rect.top) / rect.height) * 100));
-        if (!raf) {
-          raf = window.requestAnimationFrame(function () {
-            surface.style.setProperty("--mx", px.toFixed(1) + "%");
-            surface.style.setProperty("--my", py.toFixed(1) + "%");
-            raf = 0;
-          });
-        }
-      });
-    });
-  }
 });
